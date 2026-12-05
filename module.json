@@ -1,0 +1,40 @@
+{
+  "id": "daggerheart-item-parcels",
+  "title": "Daggerheart Item Parcels",
+  "description": "Create clickable map parcels with Daggerheart items and currency.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "authors": [
+    {
+      "name": "Jordan Phelps",
+      "url": "https://github.com/Bossmanwasem"
+    }
+  ],
+  "url": "https://github.com/Bossmanwasem/daggerheart-item-parcels",
+  "manifest": "https://raw.githubusercontent.com/Bossmanwasem/daggerheart-item-parcels/main/module.json",
+  "download": "https://github.com/Bossmanwasem/daggerheart-item-parcels/releases/download/v0.1.0/daggerheart-item-parcels-v0.1.0.zip",
+  "readme": "https://github.com/Bossmanwasem/daggerheart-item-parcels#readme",
+  "changelog": "https://github.com/Bossmanwasem/daggerheart-item-parcels/blob/main/CHANGELOG.md",
+  "bugs": "https://github.com/Bossmanwasem/daggerheart-item-parcels/issues",
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.12.9",
+          "verified": "2.12.9"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/parcel.js"
+  ],
+  "styles": [
+    "styles/parcel.css"
+  ]
+}
