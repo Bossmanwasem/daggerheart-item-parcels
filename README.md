@@ -25,6 +25,24 @@ A Foundry VTT module for quickly preparing loot and currency parcels in Daggerhe
 3. Click **Create Chest on Map**. The chest appears at the center of the active scene; move it into position.
 4. Select the chest token, choose the recipient, and click **Give Contents**.
 
+## Screenshots
+
+### Launch the parcel creator
+
+![Create Item Parcel button in the Token Controls](https://i.imgur.com/2dkmcPt.png)
+
+### Build the parcel
+
+![Parcel builder with a Daggerheart item and currency](https://i.imgur.com/PhJq6s1.png)
+
+### Place and open the chest
+
+![Chest token on the scene with its parcel ready to give](https://i.imgur.com/FdEjwQq.png)
+
+### Review an opened parcel
+
+![Opened Hag Chest parcel showing its item, currency, and opened status](https://i.imgur.com/kEZCjPt.png)
+
 ## Compatibility
 
 Developed for Foundry VTT 14 and Daggerheart 2.12.9.
