@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - Add a world setting in Game Settings to enable or disable the player parcel view; disabling it closes open player views across connected clients, prevents players from selecting parcel tokens, and blocks new views and claims. Player view opens are authorized by the active GM so stale player-side settings cannot expose the sheet.
 - Add a Foundry file picker for custom parcel chest images.
