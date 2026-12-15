@@ -8,8 +8,12 @@ A Foundry VTT module for quickly preparing loot and currency parcels in Daggerhe
 - Drag Daggerheart weapons, armor, consumables, and loot into a parcel.
 - Choose a custom chest image with Foundry's file picker or enter an image path.
 - Scroll the item list when a parcel contains more items than fit in the visible list.
-- Let players claim individual items and chosen amounts of currency to a character they own.
-- Let players send remaining items to the party sheet or split currency evenly among player characters, with any remainder going to the party sheet.
+- Let players claim individual items and chosen amounts of currency to a character they own. Currency rows show the available amount and a Claim or Claimed button.
+- Let players send remaining items to a party sheet they own. When multiple owned party sheets are available, players can choose the destination.
+- Split currency evenly among the selected party's player-owned characters, with any remainder going to that party sheet.
+- Optionally lock parcels behind a Daggerheart Finesse roll, set a difficulty for each parcel, and keep contents hidden for each player until they succeed.
+- Automatically give advantage when the rolling character has the Pick and Pull domain card in their active loadout; players can still select experiences and normal roll modifiers in the Daggerheart roll dialog.
+- Optionally mark escalating Stress after failed attempts: the first failure marks 1 Stress, the second marks 2, and so on for that player and parcel.
 - Add the Daggerheart currency types enabled in the world: coins, handfuls, bags, and chests.
 - Recipient defaults to the selected character token, the user's assigned character, or the first party actor.
 - Creates a clickable chest token and marks it opened after the GM grants its contents.
@@ -28,6 +32,7 @@ A Foundry VTT module for quickly preparing loot and currency parcels in Daggerhe
 2. Drag items into the drop area, choose a chest image if desired, and enter currency.
 3. Click **Create Chest on Map**. The chest appears at the center of the active scene; move it into position.
 4. Select the chest token. The GM can choose a recipient and give the remaining contents; players can claim items individually or send all remaining items to the party sheet.
+5. To use locked parcels, enable **Enable Locked Parcels** under **Game Settings**. This automatically turns on **Enable Player Parcel View**. Set a difficulty on any parcel and optionally enable **Stress on Failed Lock Attempts** in the same settings menu.
 
 ## Screenshots
 
@@ -54,4 +59,3 @@ Developed for Foundry VTT 14 and Daggerheart 2.12.9.
 ## License
 
 No open-source license has been selected yet. Until a license is added, the source is publicly visible but retains its default copyright protections.
-

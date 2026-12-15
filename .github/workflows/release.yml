@@ -1,0 +1,34 @@
+name: Publish Foundry release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - module.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test parcel locks
+        run: |
+          node --check scripts/parcel.js
+          node --test tests/parcel-lock.test.cjs
+      - name: Package and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "require('./module.json').version")
+          tag="v$version"
+          archive="daggerheart-item-parcels-$tag.zip"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists."
+            exit 0
+          fi
+          zip -r "$archive" module.json scripts styles README.md CHANGELOG.md
+          gh release create "$tag" "$archive" --target "$GITHUB_SHA" --title "Daggerheart Item Parcels $tag" --notes "Unlock a parcel for everyone after a successful Finesse roll. Fix lock state synchronization, party transfer permissions, and currency claiming. See CHANGELOG.md for details."
